@@ -1,0 +1,29 @@
+
+class AttendanceRecord { 
+  final String id;
+  final String type;
+  final String date;
+  final String title;
+  final String subtitle;
+  final String status;
+  final int minutesWorked;
+  }
+
+class LeaveRequest {
+  final String type;
+  final String duration;
+  final DateTime fromDate;
+  final DateTime toDate;
+  final String reason;
+  }
+
+  class User {
+  final String id;
+  final String name;
+  final String email;
+  final String position;
+  final String phoneNumber;
+  final String avatarUrl;
+  final String? password;
+  final File? localImage;
+  }
